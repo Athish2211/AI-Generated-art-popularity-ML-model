@@ -140,8 +140,3 @@ Voting Regressor - RMSE: 10.9876, R2: 0.8923
 - Add time-of-posting and seasonal trends.
 - Deploy as a **web app** using Streamlit or Flask.
 - Use SHAP values for more explainable predictions.
-
----
-
-## 📜 License
-This project is licensed under the **MIT License**.
